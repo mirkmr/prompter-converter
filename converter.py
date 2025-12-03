@@ -64,6 +64,7 @@ def create_presentation_from_docx(docx_file, output_file):
         if p.runs:
             p.runs[0].font.name = FONT_NAME
             p.runs[0].font.size = FONT_SIZE
+            p.runs[0].font.bold = True
             
     prs.save(output_file)
     return output_file
