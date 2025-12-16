@@ -17,7 +17,7 @@ def create_presentation_from_docx(docx_file, output_file):
     
     # Constants
     FONT_NAME = '맑은 고딕'
-    FONT_SIZE = Pt(20)
+    FONT_SIZE = Pt(25)
     LINE_SPACING = 1.5
     
     slides_content = []
